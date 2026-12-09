@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#e23744"><title>Zaika Express – Food delivery</title>
+<meta name="theme-color" content="#f8380a"><title>Zaika Express – Food delivery</title>
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -11,9 +11,9 @@ html{scroll-behavior:smooth}body{font-family:'Plus Jakarta Sans',system-ui,sans-
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
 .scr{display:none;min-height:100vh}.scr.on{display:block}[id]{scroll-margin-top:130px}
 .w{max-width:1080px;margin:0 auto;padding:0 16px}
-#splash{position:fixed;inset:0;z-index:300;background:var(--b);color:#fff;display:grid;place-content:center;text-align:center;transition:.4s}#splash.off{opacity:0;pointer-events:none}
-.logo{width:76px;height:76px;border-radius:22px;background:#fff;color:var(--b);font-size:40px;font-weight:800;display:grid;place-items:center;margin:0 auto 12px}
-#splash h1{font-size:26px}#splash p{opacity:.9;margin-top:4px}
+#splash{position:fixed;inset:0;z-index:300;background:linear-gradient(160deg,#ff4a0a,#e81c00);color:#fff;display:grid;place-content:center;text-align:center;transition:.25s}#splash.off{opacity:0;pointer-events:none}
+.logo{width:104px;height:104px;margin:0 auto 16px;border-radius:28px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.28)}.logo img{width:100%;height:100%;display:block}
+#splash h1{font-size:28px;font-weight:800;letter-spacing:-.5px}#splash p{opacity:.9;margin-top:6px;font-size:14px}
 /* auth */
 .lh{background:linear-gradient(160deg,var(--b),color-mix(in srgb,var(--b) 65%,#000));color:#fff;padding:60px 24px 96px;text-align:center}
 .lh .em{font-size:44px;letter-spacing:8px}.lh h1{font-size:28px;margin-top:12px}.lh p{opacity:.9;margin-top:6px}
@@ -43,13 +43,13 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;bo
 .bn:after{content:'';position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.14)}
 .bn b{font-size:19px;line-height:1.2;position:relative;z-index:1}.bn span{font-size:12.5px;opacity:.92;margin-top:5px;position:relative;z-index:1}
 @media(min-width:800px){.bn{width:calc((100% - 24px)/3)}}
-.h2{font-size:19px;font-weight:800;margin:22px 0 8px;letter-spacing:-.2px}
+.h2{font-size:20px;font-weight:800;margin:26px 0 10px;letter-spacing:-.3px}
 .cats{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px}.cats::-webkit-scrollbar{display:none}
-.cat{flex:none;width:74px;text-align:center}.cat .ic{width:70px;height:70px;border-radius:50%;background:#fff;box-shadow:0 2px 12px rgba(28,28,40,.08);display:grid;place-items:center;font-size:32px;margin:0 auto 6px;border:2.5px solid transparent;overflow:hidden}
+.cat{flex:none;width:80px;text-align:center}.cat .ic{width:76px;height:76px;border-radius:50%;background:#fff;box-shadow:0 2px 12px rgba(28,28,40,.08);display:grid;place-items:center;font-size:32px;margin:0 auto 6px;border:2.5px solid transparent;overflow:hidden}
 .cat .ic img{width:100%;height:100%;object-fit:cover}.cat span{font-size:12px;font-weight:600;color:var(--mu)}.cat.on .ic{border-color:var(--b);background:var(--bl)}.cat.on span{color:var(--b)}
 .picks{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px 10px}.picks::-webkit-scrollbar{display:none}
-.pk{flex:none;width:170px;background:#fff;border-radius:var(--r);box-shadow:0 2px 12px rgba(28,28,40,.07);overflow:hidden;display:flex;flex-direction:column}
-.pk .pi{height:120px;background:linear-gradient(135deg,var(--bl),#fff1ea);display:grid;place-items:center;font-size:50px;overflow:hidden}.pk .pb{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
+.pk{flex:none;width:196px;background:#fff;border-radius:var(--r);box-shadow:0 2px 12px rgba(28,28,40,.07);overflow:hidden;display:flex;flex-direction:column}
+.pk .pi{height:148px;background:linear-gradient(135deg,var(--bl),#fff1ea);display:grid;place-items:center;font-size:50px;overflow:hidden}.pk .pb{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1}
 .pk h4{font-size:14px;line-height:1.3}.pk .pr{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:10px;font-weight:700}
 img{max-width:100%}.pi img,.di img{width:100%;height:100%;object-fit:cover}
 .fl{position:sticky;top:112px;z-index:40;background:var(--bg);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px 16px;margin:6px -16px 0}.fl::-webkit-scrollbar{display:none}
@@ -61,7 +61,7 @@ img{max-width:100%}.pi img,.di img{width:100%;height:100%;object-fit:cover}
 .dh{display:flex;justify-content:space-between;gap:14px;padding:18px 0;border-bottom:1px dashed var(--ln)}.dh.so{opacity:.55}
 .vt{display:inline-block;width:15px;height:15px;border:1.5px solid var(--g);border-radius:3px;position:relative;vertical-align:middle}.vt:after{content:'';position:absolute;inset:3px;border-radius:50%;background:var(--g)}.vt.nv{border-color:#c4222f}.vt.nv:after{background:#c4222f}
 .bs{font-size:11px;font-weight:700;color:#d97706;margin-left:6px}.di0{flex:1;min-width:0}.di0 h3{font-size:16px;margin-top:6px}.dp{font-weight:600;margin-top:3px}.dd{font-size:13px;color:var(--mu);margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.dw{position:relative;width:118px;flex:none;align-self:flex-start}.di{width:118px;height:102px;border-radius:14px;background:linear-gradient(135deg,var(--bl),#fff1ea);display:grid;place-items:center;font-size:42px;overflow:hidden}.dw .ct{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%)}
+.dw{position:relative;width:136px;flex:none;align-self:flex-start}.di{width:136px;height:120px;border-radius:14px;background:linear-gradient(135deg,var(--bl),#fff1ea);display:grid;place-items:center;font-size:42px;overflow:hidden}.dw .ct{position:absolute;left:50%;bottom:-14px;transform:translateX(-50%)}
 .add{background:#fff;color:var(--g);border:1px solid #d4d5d9;font-weight:800;font-size:14px;width:94px;height:36px;border-radius:10px;box-shadow:0 3px 8px rgba(28,28,40,.12)}.add.sm{width:76px;height:32px;font-size:13px;box-shadow:none}.add:disabled{color:var(--mu)}
 .qty{display:flex;align-items:center;justify-content:space-between;width:94px;height:36px;background:#fff;border:1px solid #d4d5d9;border-radius:10px;box-shadow:0 3px 8px rgba(28,28,40,.12)}.qty.sm{width:76px;height:32px;box-shadow:none}.qty button{width:30px;height:100%;color:var(--g);font-size:18px;font-weight:800}.qty b{color:var(--g);font-size:14px}
 .empty{text-align:center;color:var(--mu);padding:50px 20px}
@@ -89,9 +89,14 @@ footer{margin-top:26px;background:var(--ink);color:#b4b6c2;padding:26px 0 30px;f
 .ar{display:flex;align-items:center;gap:8px;background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:8px}.ar .ae{font-size:26px;width:40px;text-align:center;flex:none}.ar .ai{flex:1;min-width:0}.ar .ai small{display:block;color:var(--mu);font-size:12px}
 .ar button{font-size:12px;font-weight:700;padding:7px 10px;border-radius:8px;background:var(--bg)}.ar .in{padding:8px 10px}.ar .in.e{width:60px;text-align:center}
 #frm{position:fixed;inset:0;z-index:210;background:rgba(28,28,40,.6);display:none;align-items:center;justify-content:center;padding:14px}#frm.on{display:flex}#frm>div{background:#fff;border-radius:18px;padding:18px;width:100%;max-width:440px;max-height:92vh;overflow:auto}
+.trk{background:#fff;border-radius:var(--r);box-shadow:0 2px 12px rgba(28,28,40,.08);padding:14px 16px;margin-top:14px;border-left:5px solid var(--g)}.trk .tl{font-weight:700;margin-top:3px}.rv p{margin:12px 0 6px;font-size:14px;font-weight:600}
+.stars{display:flex;gap:4px}.stars button{font-size:36px;color:#d6d6dc;line-height:1}.stars button.on{color:#f5a524}
+.oc{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 6px rgba(0,0,0,.05)}.oh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.ot{font-size:13px;color:var(--mu);margin-top:3px}.oi{font-size:13.5px;margin:8px 0;padding:8px 10px;background:var(--bg);border-radius:8px}
+.os{font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:20px;background:#fdebed;color:#c4222f}.os.s-delivered{background:#e5f6ee;color:#0f7a52}.os.s-out,.os.s-preparing,.os.s-accepted{background:#fff3d6;color:#8a5a00}
+.ob{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}.ob button{font-size:12px;font-weight:700;padding:8px 11px;border-radius:8px;background:var(--bg)}.ah span button{font-size:14px}
 </style></head><body>
 <div class="tt" id="tt"></div>
-<div id="splash"><div class="logo" id="sl">Z</div><h1 id="sb"></h1><p id="stg"></p></div>
+<div id="splash"><div class="logo" id="sl"><img src="icon-192.png" alt=""></div><h1 id="sb"></h1><p id="stg"></p></div>
 
 <section class="scr" id="login"><div class="lh"><div class="em">🍔🍕🥤</div><h1 id="lt"></h1><p id="ls"></p></div>
 <div class="lc"><h2>Log in or sign up</h2><div class="pg"><span>+91</span><input id="lp" inputmode="numeric" maxlength="10" placeholder="Enter mobile number" autocomplete="tel"></div>
@@ -114,7 +119,7 @@ footer{margin-top:26px;background:var(--ink);color:#b4b6c2;padding:26px 0 30px;f
 <div class="scr" id="app">
 <header class="top"><div class="w"><div class="t1"><button class="loc" id="locb"><span class="pin">📍</span><span><small>Delivering to</small><b id="hl"></b></span></button><div style="display:flex;align-items:center;gap:10px"><span class="pill" id="st"></span><span class="brandtag" id="hb"></span></div></div>
 <div class="sr">🔍<input id="q" type="search" placeholder="Search burgers, pizza, shakes…" autocomplete="off"></div></div></header>
-<main class="w"><div class="hs" id="bns"></div>
+<main class="w"><div class="trk" id="trk" style="display:none"></div><div class="hs" id="bns"></div>
 <div class="h2" id="cth">What's on your mind?</div><div class="cats" id="cats"></div>
 <div id="pw"><div class="h2">⭐ Best sellers</div><div class="picks" id="pks"></div></div>
 <div class="fl"><button class="chip" id="fv">🟢 Veg</button><button class="chip" id="fb">⭐ Bestseller</button><select class="chip" id="so"><option value="0">Sort: Recommended</option><option value="1">Price: Low to High</option><option value="2">Price: High to Low</option></select></div>
@@ -134,6 +139,16 @@ footer{margin-top:26px;background:var(--ink);color:#b4b6c2;padding:26px 0 30px;f
 <button class="cta" id="go" style="width:calc(100% - 24px);margin:6px 12px 8px">Place order on WhatsApp</button><p class="hint" style="text-align:center;margin:0 12px 18px">WhatsApp will open with your order ready – just press Send.</p></div></div>
 
 <div id="adm"></div><div id="frm"></div>
+<script type="module">
+import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import{getFirestore,doc,getDoc,setDoc,addDoc,updateDoc,onSnapshot,collection,query,orderBy,limit,serverTimestamp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import{getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const app=initializeApp({apiKey:"AIzaSyCvGAFINeiNnYIGG5AJUkvrnf-BzIg_TpU",authDomain:"zaika-express-d1ad5.firebaseapp.com",projectId:"zaika-express-d1ad5",storageBucket:"zaika-express-d1ad5.firebasestorage.app",messagingSenderId:"1030687509733",appId:"1:1030687509733:web:a82e3db1f8690ed931d80c"});
+const db=getFirestore(app),auth=getAuth(app);
+window.FB={db,auth,doc,getDoc,setDoc,addDoc,updateDoc,onSnapshot,collection,query,orderBy,limit,serverTimestamp,
+ signIn:(e,p)=>signInWithEmailAndPassword(auth,e,p),signOut:()=>signOut(auth),onAuth:cb=>onAuthStateChanged(auth,cb)};
+window.dispatchEvent(new Event('fb-ready'));
+</script>
 <script>
 /* ===== Default data (everything here is editable from the in-app Admin panel) ===== */
 const R=[["Burgers","Classic Veg Burger","Aloo tikki, fresh veggies, cheese sauce",89,1,1,"🍔"],["Burgers","Paneer Crunch Burger","Crispy paneer patty, mayo",119,1,0,"🍔"],["Burgers","Chicken Cheese Burger","Crispy chicken, double cheese",149,0,0,"🍔"],
@@ -146,26 +161,33 @@ const R=[["Burgers","Classic Veg Burger","Aloo tikki, fresh veggies, cheese sauc
 ["Shakes","Chocolate Shake","Thick, cold, double chocolate",109,1,1,"🥤"],["Shakes","Oreo Shake","With oreo crunch",119,1,0,"🥤"],
 ["Coffee & Tea","Cold Coffee","Classic with ice cream",99,1,1,"☕"],["Coffee & Tea","Masala Chai","Strong ginger tea",25,1,0,"🍵"],
 ["Desserts","Brownie with Ice Cream","Warm brownie, vanilla scoop",129,1,0,"🍫"],["Combos","Burger + Fries + Drink","Classic veg burger, fries, soda",179,1,1,"🍱"],["Combos","Friends Combo","2 burgers, 1 fries, 2 shakes",399,1,0,"🍱"]];
-const DEF={cfg:{brand:"Zaika Express",tagline:"Hot, fresh food at your door",color:"#e23744",phone:"918741038968",call:"",email:"",instagram:"",facebook:"",address:"",city:"Anupgarh",fssai:"",
+const DEF={cfg:{brand:"Zaika Express",tagline:"Hot, fresh food at your door",color:"#f8380a",phone:"918741038968",call:"",email:"",instagram:"",facebook:"",address:"",city:"Anupgarh",fssai:"",
 areas:["Anupgarh City","Nearby Area 1","Nearby Area 2"],fee:30,freeAbove:499,min:149,open:11,close:23,accepting:true,otp:"demo",pin:"1234",
 offers:["Made fresh to order|Hot food, packed with care","Pay on delivery|Cash or UPI when your food arrives"]},
 cats:[["Burgers","🍔"],["Pizza","🍕"],["Pasta","🍝"],["Momos","🥟"],["Chinese","🍜"],["Rolls","🌯"],["Snacks","🍟"],["Shakes","🥤"],["Coffee & Tea","☕"],["Desserts","🍫"],["Combos","🍱"]].map(a=>({n:a[0],i:a[1]})),
 menu:R.map((r,i)=>({id:i+1,c:r[0],n:r[1],d:r[2],p:r[3],v:r[4],b:r[5],e:r[6],img:"",s:0}))};
 /* ===== helpers ===== */
+let admin=null;const fbReady=()=>window.FB?Promise.resolve():new Promise(r=>addEventListener('fb-ready',r,{once:true}));
 const $=id=>document.getElementById(id),E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LS=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
 let D=structuredClone(DEF),U=LS('zx_user')||{},cart=LS('zx_cart')||{},S={cat:'',term:'',veg:0,best:0,sort:'0'},tt,code='',spice='Medium',dp;
 const C=()=>D.cfg,fh=h=>((h+11)%12+1)+' '+(h>=12?'PM':'AM'),isOpen=()=>{const h=new Date().getHours();return C().accepting&&h>=C().open&&h<C().close};
 const toast=t=>{const e=$('tt');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2200)};
 const tel=()=>{const t=(C().call||C().phone).replace(/\D/g,'');return 'tel:+'+(t.length===10?'91'+t:t)};
-function commit(){const x=structuredClone(D);LS('zx_data',x);renderAll()}
-async function load(){let x=LS('zx_data');if(!x){try{const r=await fetch('data.json',{cache:'no-store'});if(r.ok)x=await r.json()}catch(e){}}
- if(x){D.cfg=Object.assign({},DEF.cfg,x.cfg);if(x.cats)D.cats=x.cats;if(x.menu)D.menu=x.menu}}
+function commit(){renderAll();const x=structuredClone(D);delete x.cfg.pin;if(window.FB&&admin)FB.setDoc(FB.doc(FB.db,'app','data'),x).catch(e=>toast('Save failed: '+e.code));else LS('zx_data',x)}
+const apply=x=>{D.cfg=Object.assign({},DEF.cfg,x.cfg);if(x.cats)D.cats=x.cats;if(x.menu)D.menu=x.menu};
+async function load(){await Promise.race([fbReady(),new Promise(r=>setTimeout(r,4000))]);
+ if(window.FB){const ref=FB.doc(FB.db,'app','data');
+  try{const s=await FB.getDoc(ref);if(s.exists())apply(s.data())}catch(e){}
+  FB.onSnapshot(ref,s=>{if(s.exists()&&!admin){apply(s.data());renderAll()}},()=>{});
+  FB.onAuth(u=>{admin=u;A.ok=!!u;if(u)A.watch()});return}
+ let x=LS('zx_data');if(!x){try{const r=await fetch('data.json',{cache:'no-store'});if(r.ok)x=await r.json()}catch(e){}}
+ if(x)apply(x)}
 /* ===== screens ===== */
 function show(id){document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)}
 function brand(){const c=C();document.documentElement.style.setProperty('--b',c.color);document.title=c.brand+' – Food delivery';
  document.querySelector('meta[name=theme-color]').content=c.color;
- ['sb','lt','hb','fb2'].forEach(i=>$(i).textContent=c.brand);$('stg').textContent=c.tagline;$('ls').textContent=c.tagline;$('sl').textContent=c.brand[0]}
+ ['sb','lt','hb','fb2'].forEach(i=>$(i).textContent=c.brand);$('stg').textContent=c.tagline;$('ls').textContent=c.tagline;}
 function route(){U.phone&&U.area?show('app'):U.phone?(fillLoc(),show('loc')):show('login')}
 $('lgo').onclick=()=>{const p=$('lp').value.trim();if(!/^[6-9]\d{9}$/.test(p))return toast('Enter a valid 10-digit mobile number');U.phone=p;sendOtp()};
 $('lp').oninput=e=>e.target.value=e.target.value.replace(/\D/g,'');
@@ -223,12 +245,13 @@ $('barb').onclick=()=>{drawCart();$('sh').classList.add('on')};$('cx').onclick=(
 $('go').onclick=()=>{const t=T(),c=C();
  if(!isOpen())return alert('We are closed right now. Orders open at '+fh(c.open)+' and close at '+fh(c.close)+'.');
  if(t.s<c.min)return alert('Minimum order is ₹'+c.min);if(!/^\d{11,15}$/.test(c.phone))return alert('Order number is not set. Open Admin → Settings.');
- const sp=document.querySelector('input[name=sp]:checked').value,pay=document.querySelector('input[name=pay]:checked').value;let i=0;
+ const no='ZX'+String(Date.now()).slice(-6),sp=document.querySelector('input[name=sp]:checked').value,pay=document.querySelector('input[name=pay]:checked').value;let i=0;
  const items=Object.keys(cart).map(id=>{const m=D.menu.find(x=>x.id==id);return (++i)+'. '+m.n+' x '+cart[id]+' = ₹'+m.p*cart[id]}).join('\n'),ex=[];
  if($('cut').checked)ex.push('No cutlery');if($('lessoil').checked)ex.push('Less oil');
- const msg='*🆕 NEW ORDER – '+c.brand+'*\n\n*Items*\n'+items+'\n\nItem total: ₹'+t.s+'\nDelivery: '+(t.d?'₹'+t.d:'Free')+'\n*Total to pay: ₹'+t.t+'*\nPayment: '+pay+'\n\n*Preferences*\nSpice: '+sp+(ex.length?'\nExtras: '+ex.join(', '):'')+($('inst2').value.trim()?'\nNote: '+$('inst2').value.trim():'')+
+ const msg='*🆕 NEW ORDER #'+no+' – '+c.brand+'*\n\n*Items*\n'+items+'\n\nItem total: ₹'+t.s+'\nDelivery: '+(t.d?'₹'+t.d:'Free')+'\n*Total to pay: ₹'+t.t+'*\nPayment: '+pay+'\n\n*Preferences*\nSpice: '+sp+(ex.length?'\nExtras: '+ex.join(', '):'')+($('inst2').value.trim()?'\nNote: '+$('inst2').value.trim():'')+
  '\n\n*Customer*\nName: '+U.name+'\nMobile: '+U.phone+'\nArea: '+U.area+'\nAddress: '+U.addr+(U.lat?'\nMap: https://maps.google.com/?q='+U.lat+','+U.lng:'')+'\n\nPlease confirm and deliver as soon as possible. 🙏';
- window.open('https://wa.me/'+c.phone+'?text='+encodeURIComponent(msg),'_blank');toast('WhatsApp is opening – press Send to place your order')};
+ window.open('https://wa.me/'+c.phone+'?text='+encodeURIComponent(msg),'_blank');toast('WhatsApp is opening – press Send to place your order');
+ if(window.FB)FB.addDoc(FB.collection(FB.db,'orders'),{no,status:'new',name:U.name,phone:U.phone,area:U.area,addr:U.addr,lat:U.lat||null,lng:U.lng||null,items:items.split('\n'),total:t.t,pay,spice:sp,note:$('inst2').value.trim()+(ex.length?' ['+ex.join(', ')+']':''),at:FB.serverTimestamp()}).then(r=>{LS('zx_last',{id:r.id});cart={};LS('zx_cart',cart);$('sh').classList.remove('on');renderAll();track()}).catch(()=>{})};
 /* ===== events ===== */
 document.addEventListener('click',e=>{const d=e.target.closest('[data-d]');if(d)return chg(+d.dataset.id,+d.dataset.d);
  const c=e.target.closest('[data-cat]');if(c){S.cat=S.cat===c.dataset.cat?'':c.dataset.cat;renderAll();return}if(e.target===$('sh'))$('sh').classList.remove('on')});
@@ -240,11 +263,16 @@ let taps=0;$('hb').onclick=()=>{if(++taps>=5){taps=0;A.open()}setTimeout(()=>tap
 addEventListener('hashchange',()=>{if(location.hash==='#admin')A.open()});
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;$('inst').style.display='block'});$('inst').onclick=()=>dp&&dp.prompt();
 /* ===== ADMIN ===== */
-const A={ok:false,tab:'menu',open(){$('adm').classList.add('on');this.draw()},close(){$('adm').classList.remove('on');history.replaceState(null,'','#');renderAll()},
- pin(){$('pn').value===C().pin?(this.ok=true,this.draw()):toast('Wrong PIN')},go(t){this.tab=t;this.draw()},
- draw(){const h=$('adm'),hd='<div class="ah"><b>⚙️ Admin panel</b><button onclick="A.close()">✕ Close</button></div>';
-  if(!this.ok)return h.innerHTML=hd+'<div class="ab"><h3>Enter admin PIN</h3><input class="in" id="pn" type="password" inputmode="numeric" placeholder="PIN"><button class="cta" onclick="A.pin()">Unlock</button><p class="hint">Default PIN is 1234. Change it in Settings.</p></div>';
-  const tb=[['menu','Menu'],['cats','Categories'],['set','Settings'],['pub','Publish']].map(t=>'<button class="'+(t[0]===this.tab?'on':'')+'" onclick="A.go(\''+t[0]+'\')">'+t[1]+'</button>').join('');
+const A={ok:false,tab:'ord',orders:[],open(){$('adm').classList.add('on');this.draw()},close(){$('adm').classList.remove('on');history.replaceState(null,'','#');renderAll()},
+ async login(){if(!window.FB)return toast('Connecting… try again');try{await FB.signIn($('ae').value.trim(),$('ap').value);const ref=FB.doc(FB.db,'app','data'),r=await FB.getDoc(ref);if(!r.exists()){const x=structuredClone(D);delete x.cfg.pin;await FB.setDoc(ref,x)}admin=FB.auth.currentUser;this.ok=true;this.watch();this.draw()}catch(e){toast(e.code==='permission-denied'?'Set Firestore rules first':'Login failed – check email & password')}},
+ out(){FB.signOut().then(()=>{this.ok=false;this.close()})},
+ watch(){if(this.w||!window.FB)return;this.w=1;FB.onSnapshot(FB.query(FB.collection(FB.db,'orders'),FB.orderBy('at','desc'),FB.limit(60)),s=>{const n=s.docs.length;if(this.n!==undefined&&n>this.n)toast('🔔 New order received!');this.n=n;this.orders=s.docs.map(d=>({id:d.id,...d.data()}));if(this.ok&&this.tab==='ord'&&$('adm').classList.contains('on'))this.draw()},()=>{})},
+ ord(){if(!this.orders.length)return '<div class="empty">No orders yet</div>';const S=['new','accepted','preparing','out','delivered'],L={new:'New',accepted:'Accepted',preparing:'Preparing',out:'Out for delivery',delivered:'Delivered'};
+  return this.orders.map(o=>'<div class="oc"><div class="oh"><b>#'+E(o.no)+'</b><span class="os s-'+o.status+'">'+L[o.status]+'</span></div><div class="ot">'+E(o.name)+' · +91 '+E(o.phone)+'</div><div class="ot">'+E(o.area)+', '+E(o.addr)+'</div><div class="oi">'+(o.items||[]).map(E).join('<br>')+'</div><div class="ot"><b>₹'+o.total+'</b> · '+E(o.pay)+' · Spice: '+E(o.spice)+(o.note?' · '+E(o.note):'')+'</div>'+(o.rating?'<div class="ot">'+'★'.repeat(o.rating)+'☆'.repeat(5-o.rating)+' '+E(o.review||'')+'</div>':'')+'<div class="ob">'+S.filter(x=>x!==o.status).map(x=>'<button onclick="A.st(\''+o.id+'\',\''+x+'\')">'+L[x]+'</button>').join('')+'<a class="lnk" href="tel:+91'+E(o.phone)+'">📞 Call</a></div></div>').join('')},
+ st(id,x){FB.updateDoc(FB.doc(FB.db,'orders',id),{status:x}).catch(()=>toast('Update failed'))},go(t){this.tab=t;this.draw()},
+ draw(){const h=$('adm'),hd='<div class="ah"><b>⚙️ Admin panel</b><span><button onclick="A.out()">Logout</button> &nbsp; <button onclick="A.close()">✕</button></span></div>';
+  if(!this.ok)return h.innerHTML=hd+'<div class="ab"><h3>Admin login</h3><input class="in" id="ae" type="email" placeholder="Email" autocomplete="username"><input class="in" id="ap" type="password" placeholder="Password" style="margin-top:10px" autocomplete="current-password"><button class="cta" onclick="A.login()">Log in</button></div>';
+  const tb=[['ord','Orders'],['menu','Menu'],['cats','Categories'],['set','Settings']].map(t=>'<button class="'+(t[0]===this.tab?'on':'')+'" onclick="A.go(\''+t[0]+'\')">'+t[1]+'</button>').join('');
   h.innerHTML=hd+'<div class="tabs">'+tb+'</div><div class="ab">'+this[this.tab]()+'</div>'},
  menu(){let o='<button class="cta" onclick="A.edit()">+ Add new item</button>';D.cats.concat([...new Set(D.menu.map(m=>m.c))].filter(n=>!D.cats.some(c=>c.n===n)).map(n=>({n}))).forEach(k=>{const l=D.menu.filter(m=>m.c===k.n);if(!l.length)return;o+='<h3>'+E(k.n)+'</h3>'+l.map(m=>'<div class="ar"><div class="ae">'+E(m.e)+'</div><div class="ai"><b>'+E(m.n)+'</b><small>₹'+m.p+' · '+(m.v?'Veg':'Non-veg')+(m.b?' · ★':'')+'</small></div><button onclick="A.stk('+m.id+')">'+(m.s?'Sold out':'In stock')+'</button><button onclick="A.edit('+m.id+')">Edit</button><button onclick="A.del('+m.id+')">🗑</button></div>').join('')});return o},
  stk(id){const m=D.menu.find(x=>x.id==id);m.s=m.s?0:1;commit();this.draw()},del(id){if(confirm('Delete this item?')){D.menu=D.menu.filter(x=>x.id!=id);commit();this.draw()}},
@@ -255,7 +283,7 @@ const A={ok:false,tab:'menu',open(){$('adm').classList.add('on');this.draw()},cl
  cats(){return '<p class="hint">Emoji or photo path on the left, category name on the right.</p><br>'+D.cats.map((k,i)=>'<div class="ar"><input class="in e" value="'+E(k.i)+'" onchange="A.ck('+i+',\'i\',this.value)"><input class="in" value="'+E(k.n)+'" onchange="A.ck('+i+',\'n\',this.value)"><button onclick="A.cd('+i+')">🗑</button></div>').join('')+'<button class="cta" onclick="A.ca()">+ Add category</button>'},
  ck(i,k,v){const c=D.cats[i];if(k==='n')D.menu.forEach(m=>{if(m.c===c.n)m.c=v});c[k]=v;commit()},ca(){D.cats.push({n:'New category',i:'🍽️'});commit();this.draw()},
  cd(i){const c=D.cats[i];if(D.menu.some(m=>m.c===c.n))return alert('Move or delete the items in this category first.');D.cats.splice(i,1);commit();this.draw()},
- set(){const F=[['brand','App name'],['tagline','Tagline'],['color','Brand colour','color'],['phone','WhatsApp number that receives orders (91XXXXXXXXXX)'],['call','Call number (optional)'],['email','Email'],['instagram','Instagram link'],['facebook','Facebook link'],['address','Address / landmark'],['city','Main city'],['fssai','FSSAI number'],['fee','Delivery fee ₹','number'],['freeAbove','Free delivery above ₹','number'],['min','Minimum order ₹','number'],['open','Opens at (hour, 0–23)','number'],['close','Closes at (hour, 0–23)','number'],['pin','Admin PIN']];
+ set(){const F=[['brand','App name'],['tagline','Tagline'],['color','Brand colour','color'],['phone','WhatsApp number that receives orders (91XXXXXXXXXX)'],['call','Call number (optional)'],['email','Email'],['instagram','Instagram link'],['facebook','Facebook link'],['address','Address / landmark'],['city','Main city'],['fssai','FSSAI number'],['fee','Delivery fee ₹','number'],['freeAbove','Free delivery above ₹','number'],['min','Minimum order ₹','number'],['open','Opens at (hour, 0–23)','number'],['close','Closes at (hour, 0–23)','number']];
   return F.map(f=>'<label class="f"><span>'+f[1]+'</span><input class="in" data-k="'+f[0]+'" type="'+(f[2]||'text')+'" value="'+E(C()[f[0]])+'"></label>').join('')+
   '<label class="f"><span>Delivery areas (one per line)</span><textarea class="in" rows="4" data-k="areas">'+E(C().areas.join('\n'))+'</textarea></label><label class="f"><span>Offer banners (one per line, format: Title|Subtitle)</span><textarea class="in" rows="3" data-k="offers">'+E(C().offers.join('\n'))+'</textarea></label>'+
   '<label class="f"><span>Accepting orders?</span><select class="in" data-k="accepting"><option value="true"'+(C().accepting?' selected':'')+'>Yes</option><option value="false"'+(C().accepting?'':' selected')+'>No – pause orders</option></select></label><label class="f"><span>Login OTP</span><select class="in" data-k="otp"><option value="demo"'+(C().otp==='demo'?' selected':'')+'>Demo OTP (shown on screen)</option><option value="off"'+(C().otp==='off'?' selected':'')+'>Skip OTP</option></select></label><p class="hint">Changes save automatically on this device.</p>'},
@@ -264,9 +292,18 @@ const A={ok:false,tab:'menu',open(){$('adm').classList.add('on');this.draw()},cl
  rs(){if(confirm('Discard changes saved on this device?')){LS('zx_data',null);location.reload()}}};
 document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;let v=e.target.value;
  if(['areas','offers'].includes(k))v=v.split('\n').map(s=>s.trim()).filter(Boolean);else if(k==='accepting')v=v==='true';else if(e.target.type==='number')v=+v;D.cfg[k]=v;commit()});
+/* ===== order tracking + review ===== */
+let tu,rate=0;
+function track(){const l=LS('zx_last');if(!l||!window.FB)return;tu&&tu();tu=FB.onSnapshot(FB.doc(FB.db,'orders',l.id),s=>{if(s.exists())drawTrack(l.id,s.data())},()=>{})}
+function drawTrack(id,o){const L={new:'Order placed – waiting for confirmation ⏳',accepted:'Order accepted ✅',preparing:'Your food is being prepared 👨‍🍳',out:'Out for delivery 🛵',delivered:'Delivered! Enjoy your meal 🎉'},el=$('trk');
+ if(o.status==='delivered'&&o.rating){el.style.display='none';return}
+ el.style.display='block';rate=0;
+ el.innerHTML='<b>Order #'+E(o.no)+'</b><div class="tl">'+L[o.status]+'</div>'+(o.status==='delivered'?'<div class="rv"><p>How was your food?</p><div class="stars">'+[1,2,3,4,5].map(n=>'<button data-star="'+n+'">★</button>').join('')+'</div><input class="in" id="rvt" placeholder="Tell us more (optional)"><button class="cta sm" style="margin-top:10px" data-send="'+id+'">Submit review</button></div>':'')}
+document.addEventListener('click',e=>{const s=e.target.closest('[data-star]');if(s){rate=+s.dataset.star;document.querySelectorAll('[data-star]').forEach(b=>b.classList.toggle('on',+b.dataset.star<=rate))}
+ const d=e.target.closest('[data-send]');if(d){if(!rate)return toast('Please tap a star rating');FB.updateDoc(FB.doc(FB.db,'orders',d.dataset.send),{rating:rate,review:($('rvt').value||'').trim().slice(0,300)}).then(()=>{toast('Thanks for your review ⭐');$('trk').style.display='none'}).catch(()=>toast('Could not send review'))}});
 /* ===== boot ===== */
-(async()=>{await load();brand();renderAll();route();if(location.hash==='#admin')A.open();
- setTimeout(()=>$('splash').classList.add('off'),900);
+(async()=>{await load();brand();renderAll();route();track();if(location.hash==='#admin')A.open();
+ setTimeout(()=>$('splash').classList.add('off'),450);
  if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
  setInterval(renderAll,60000)})();
 </script></body></html>
